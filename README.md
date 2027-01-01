@@ -99,3 +99,8 @@ This ensures long-term, jurisdictionally robust governance of the PTCE expert ne
 ### 🇪🇺 Regulatory Alignment & EBSI Interoperability
 The PTVS v1.0 architecture is explicitly designed to interoperate with the **European Blockchain Services Infrastructure (EBSI)**. PTCE accreditations are structured as EBSI-compatible Verifiable Credentials (ESSIF), and QFER hashes are anchored to EBSI Trusted Registers, ensuring native compliance with eIDAS 2.0 and MiCA across the EU.
 📄 **Official Announcement:** [PropTrust Association Announces PTVS v1.0 Interoperability with EBSI](https://forensics-oracle.org/news/proptrust-association-announces-ptvs-v1-0-interoperability-with-ebsi-the-definitive-standard-for-real-world-asset-rwa-tokenization-in-europe/)
+
+
+## Sepolia Testnet Proof of Concept — 1 January 2027
+
+The PTVSAPRISInjector contract (PTVSClaimInjector family) was deployed on the public Sepolia testnet and executed a full injection cycle as a testnet proof of concept — a synthetic, unsigned QFER with no real asset behind it, its SHA-256 verified on-chain in the emitted event. Deployment record, build artifact and findings: [deployments/sepolia](deployments/sepolia). Technical note: https://forensics-oracle.org/news/ptvsclaiminjector-sepolia-testnet-proof-of-concept/
