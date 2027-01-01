@@ -87,7 +87,7 @@ If you use PTVS v1.0 in your research, infrastructure, or commercial protocol, p
 
 
 ## 🔄 Phase 2 Update: Institutional Governance & Swiss Integration (Nov 2026)
-The PTVS v1.0 framework is currently undergoing formal institutionalization with the establishment of the **PropTrust Association (Verein)** in Zug, Switzerland, to serve as the neutral, non-profit governing body of the standard. 
+ 
 
 This ensures long-term, jurisdictionally robust governance of the PTCE expert network and the RFC-003 protocol, aligning with the highest standards of Swiss Civil Code (Art. 60-79) and EU regulatory frameworks (MiCA, Basel III).
 
