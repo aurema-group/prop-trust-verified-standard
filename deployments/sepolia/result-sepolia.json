@@ -1,0 +1,11 @@
+{
+  "mode": "sepolia",
+  "chainId": "11155111",
+  "contract": "0xa1c7c5a0a017E780292c9a829319F51372526880",
+  "deployTx": "0x9dd823968bc69ab9ded0e7a38c3ff6e6d60b53b03c0c524846b647840bb6d2f3",
+  "injectTx": "0x5e550dfdd7b4c8eb7f26de74fb0835c3605953793701756c52e82163356bea3f",
+  "eventHashMatch": true,
+  "storedRating": "2",
+  "storedBreaker": false,
+  "ptceNonce": "1"
+}
