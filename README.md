@@ -69,7 +69,7 @@ The PTVS ecosystem is fully documented across institutional, technical, and acad
 
 ## 📜 Intellectual Property & Citation
 
-Published by **Aurema Group LLC** (Delaware, USA) and governed by the **PropTrust Association** (Zug, Switzerland).
+Published by **Aurema Group LLC** (Delaware, USA) and governed by the **PropTrust Association** (in formation, Zug, Switzerland) — documentation filed with Swiss Company; name registered; registered address in Zug in process of registration.
 
 If you use PTVS v1.0 in your research, infrastructure, or commercial protocol, please cite it as follows:
 
